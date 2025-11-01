@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>FaceRecognitionApp</RootNamespace>
+    <AssemblyName>FaceRecognitionApp</AssemblyName>
+    <PlatformTarget>x64</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Emgu.CV" Version="4.*" />
+    <PackageReference Include="Emgu.CV.Bitmap" Version="4.*" />
+    <PackageReference Include="Emgu.CV.UI" Version="4.*" />
+    <PackageReference Include="Emgu.CV.runtime.windows" Version="4.*" />
+    <PackageReference Include="System.Data.SQLite.Core" Version="1.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="haarcascade_frontalface_default.xml" Condition="Exists('haarcascade_frontalface_default.xml')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="haarcascade_frontalface_default (1).xml" Condition="Exists('haarcascade_frontalface_default (1).xml')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="haarcascade_frontalface_alt2.xml" Condition="Exists('haarcascade_frontalface_alt2.xml')">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="App.config" />
+  </ItemGroup>
+</Project>

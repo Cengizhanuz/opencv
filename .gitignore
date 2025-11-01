@@ -1,0 +1,47 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+
+# NuGet
+*.nupkg
+packages/
+**/packages/*
+!**/packages/build/
+*.nuspec
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Rider / ReSharper
+.idea/
+*.DotSettings.user
+
+# Logs
+*.log
+
+# Test
+TestResult*/
+*.trx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# App specific
+# Eğitim veri seti ve model dosyası repoya dahil edilmesin
+bin/Debug/net48/dataset/
+dataset/
+trainedModel.yml
+
+# Other
+*.cache
+*.tmp
